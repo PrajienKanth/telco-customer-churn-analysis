@@ -6,8 +6,6 @@
 
 [![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Tableau_Public-E97627?style=for-the-badge)](https://public.tableau.com/views/TelcoCustomerChurn_17957021568540/ChurnOverview)
 
-🔗 **Live dashboard:** https://public.tableau.com/views/TelcoCustomerChurn_17957021568540/ChurnOverview
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
